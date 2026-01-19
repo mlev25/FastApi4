@@ -4,8 +4,8 @@ services:
     container_name: postgres_db_week4
     restart: always
     environment:
-      - POSTGRES_USER=postgres
-      - POSTGRES_PASSWORD=postgres
+      - POSTGRES_USER=${DB_USER}
+      - POSTGRES_PASSWORD=${DB_PASS}
       - POSTGRES_DB=fastapi_week4
     ports:
       - "5432:5432"
