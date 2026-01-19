@@ -1,0 +1,136 @@
+# Környezeti változók és titkos adatok
+.env
+.env.local
+.env.*.local
+*.key
+*.pem
+secrets.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE és szerkesztők
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.sublime-project
+.sublime-workspace
+.DS_Store
+
+# PyCharm
+.PyCharm
+*.iml
+
+# VS Code
+.vscode/settings.json
+.vscode/extensions.json
+
+# Database és adatok
+*.db
+*.sqlite
+*.sqlite3
+*.postgres
+*.pgdata/
+postgres_data/
+
+# Naplófájlok
+*.log
+logs/
+*.log.*
+
+# Dumpok
+*.dump
+
+# Ideiglenes és cache fájlok
+.cache/
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.hypothesis/
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# OS fájlok
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Módosított Docker
+docker-compose.override.yml
+
+# Node (ha frontend van)
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Backup fájlok
+*.bak
+*.backup
+*~
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Egyéb
+.venv
+.coverage.xml
+dist/
+build/
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Adatbázis biztonsági másolatok
+*.sql
+*.sql.backup
+
+# Nyilvános ne legyenek
+/media/uploads/
+/static/uploads/
+
+# Docker volumes
+volumes/
+db_data/
